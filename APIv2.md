@@ -46,7 +46,7 @@
 
 如要获取用户**abcd123**，密码**12345678**的`Token`：
 
-- **提交地址**：https://checkin.tcapps.twocola.com/getToken/abcd123/MTIzNDU2Nzg=
+- **提交地址**：https://checkin.tcapps.twocola.com/api/getToken/abcd123/MTIzNDU2Nzg=
 
 ### 成功返回值
 
@@ -87,7 +87,7 @@
 
 如要获取用户**abcd123**，**Token**为上方获取的`4fa4334cc1a574ca3707208dca497113@abcd123`：
 
-- **提交地址**：https://checkin.tcapps.twocola.com/checkIn/abcd123/4fa4334cc1a574ca3707208dca497113@abcd123
+- **提交地址**：https://checkin.tcapps.twocola.com/api/checkIn/abcd123/4fa4334cc1a574ca3707208dca497113@abcd123
 
 ### 成功返回值
 
