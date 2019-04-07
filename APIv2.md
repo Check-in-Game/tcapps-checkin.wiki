@@ -76,7 +76,7 @@
 
 ## 签到
 
-- **节点**：/checkIn/username/token
+- **节点**：/api/checkIn/username/token
 
 ### 参数
 
